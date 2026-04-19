@@ -1,0 +1,4 @@
+interface:
+  display_name: "TestFlight Deploy"
+  short_description: "Deploy iOS builds to TestFlight from Codex"
+  default_prompt: "Use $testflight to deploy this iOS app to TestFlight and validate the release configuration first."
